@@ -25,12 +25,6 @@ choice_budget = resolve_strategy("choice-budget", level)
 autonomy = resolve_strategy("autonomy", level)
 ```
 
-## Run the full conformance suite
-
-```bash
-python3 -m unittest discover -s tests -v
-```
-
 ## Links
 
 - TypeScript SDK & Specification: https://github.com/kumbatio/energy-system
